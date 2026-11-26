@@ -1,2 +1,5 @@
+<img width="736" height="736" alt="Untitled226_20261126135238" src="https://github.com/user-attachments/assets/e3f9f29f-a239-497b-b3c0-7d901d1dcedb" />
 
-<img width="200" height="200" alt="stars" src="https://github.com/user-attachments/assets/b281493a-9b59-4943-8a4a-f5425ec1114e" /> <img width="200" height="200" alt="purple-glitter" src="https://github.com/user-attachments/assets/87f11ea0-4644-470b-a9b8-b58e0b5b750d" />
+
+a minor           ⊹        she/her pronouns          ⊹    straight ally  ! 
+
