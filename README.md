@@ -1,6 +1,4 @@
-<img width="736" height="736" alt="Untitled226_20261126135238" src="https://github.com/user-attachments/assets/e3f9f29f-a239-497b-b3c0-7d901d1dcedb" />
-
-
+<img width="960" height="348" alt="4671879C-2833-4016-AC26-8123BA532D89" src="https://github.com/user-attachments/assets/c5548ecd-0894-42f3-9500-dd5021fa1653" />
 
 
 a minor           ⊹        she/her pronouns          ⊹    straight ally  ! 
