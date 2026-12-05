@@ -3,3 +3,5 @@
 
 a minor           ⊹        she/her pronouns          ⊹    straight ally  ! 
 
+
+<img width="368" height="368" alt="Untitled36_20261204184659" src="https://github.com/user-attachments/assets/1ef6010f-8afa-494b-beab-c8bf91b46c71" />
